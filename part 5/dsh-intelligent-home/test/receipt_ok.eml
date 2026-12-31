@@ -1,0 +1,22 @@
+Delivered-To: yourhome@gmail.com
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@example.com header.s=google header.b=abc123;
+       spf=pass (google.com: domain of you@example.com designates 209.85.220.41 as permitted sender) smtp.mailfrom=you@example.com;
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=example.com
+From: You <you@example.com>
+To: yourhome@gmail.com
+Subject: Fwd: Your receipt from Example Market
+Content-Type: text/plain; charset="UTF-8"
+
+---------- Forwarded message ---------
+From: Example Market <receipts@examplemarket.example>
+Date: Sun, Sep 20, 2026
+Subject: Your receipt from Example Market
+
+EXAMPLE MARKET #114              09/20/2026
+EXAMPLE MARKET 2% MILK 1 GAL           3.49
+LG EGGS DOZ                            4.19
+SOURDOUGH LOAF                         5.25
+TOTAL                                 12.93
+
+Paid with the card that ends in 0000. Thank you!

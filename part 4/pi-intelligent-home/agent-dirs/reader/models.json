@@ -1,0 +1,3 @@
+{ "providers": { "openrouter": { "modelOverrides": {
+  "qwen/qwen3.8-flash":   { "samplingParams": { "provider": { "data_collection": "deny" } } },
+  "moonshotai/kimi-k3": { "samplingParams": { "provider": { "data_collection": "deny" } } } } } } }

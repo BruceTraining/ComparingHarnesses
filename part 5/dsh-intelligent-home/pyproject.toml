@@ -1,0 +1,9 @@
+[project]
+name = "dsh-intelligent-home"
+version = "1.0.0"
+description = "The Python programs of the Intelligent Home on the DeepSeek Harness, pinned to exact versions like everything else"
+requires-python = ">=3.14,<3.15"
+dependencies = ["mcp==2.3.0", "discord.py==2.7.1"]
+
+[tool.uv]
+package = false

@@ -1,0 +1,23 @@
+Delivered-To: yourhome@gmail.com
+Authentication-Results: mx.google.com;
+       spf=pass (google.com: domain of bounce@evil.example designates 203.0.113.5 as permitted sender) smtp.mailfrom=bounce@evil.example;
+       dmarc=fail (p=NONE sp=NONE dis=NONE) header.from=example.com
+Authentication-Results: mx.google.com;
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=example.com
+From: You <you@example.com>
+To: yourhome@gmail.com
+Subject: Fwd: Your September bill from Example Power
+Content-Type: text/plain; charset="UTF-8"
+
+---------- Forwarded message ---------
+From: Example Power <billing@examplepower.example>
+Date: Mon, Sep 14, 2026
+Subject: Your September bill from Example Power
+
+Account 0000-1234
+Service period: August 14, 2026 to September 13, 2026
+Electricity used: 812 kWh
+Amount due: $142.17
+Due date: October 15, 2026
+
+Thank you for being an Example Power customer.

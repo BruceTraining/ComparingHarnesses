@@ -1,0 +1,4 @@
+_trainer.md
+*.db
+.venv/
+*_trainer.md

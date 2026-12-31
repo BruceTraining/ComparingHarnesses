@@ -1,0 +1,71 @@
+# The other settings Part 3 uses, as they sit in ~/.hermes/config.yaml.
+# Replace <the qwen slug> with the Qwen model you picked in the OpenRouter catalog.
+model:
+  provider: openrouter
+  default: <the qwen slug>
+# The policy appears twice on purpose: a scheduled job only sends the copy that sits under its model's own name,
+# so whenever you change the slug, change it in both places.
+provider_routing:
+  data_collection: deny
+  models:
+    <the qwen slug>:
+      data_collection: deny
+
+# Background work and scheduled jobs stay on the cheap model, with their own copy of the policy.
+# These are the 5 tasks that section 6 of the Hermes guide starts with; the "Configure auxiliary
+# models" menu inside `hermes model` walks you through the rest.
+auxiliary:
+  compression:
+    provider: openrouter
+    model: <the qwen slug>
+    extra_body:
+      provider:
+        data_collection: deny
+  background_review:
+    provider: openrouter
+    model: <the qwen slug>
+    extra_body:
+      provider:
+        data_collection: deny
+  curator:
+    provider: openrouter
+    model: <the qwen slug>
+    extra_body:
+      provider:
+        data_collection: deny
+  title_generation:
+    provider: openrouter
+    model: <the qwen slug>
+    extra_body:
+      provider:
+        data_collection: deny
+  vision:
+    provider: openrouter
+    model: <the qwen slug>
+    extra_body:
+      provider:
+        data_collection: deny
+cron:
+  model: <the qwen slug>
+
+# Optional, and only for a home with Discord: a #think channel pinned to Kimi K3 for the hard questions.
+platforms:
+  discord:
+    channel_overrides:
+      "<the #think channel ID>":
+        provider: openrouter
+        model: moonshotai/kimi-k3
+
+# Every proposed memory line and every proposed skill waits for your approval.
+memory:
+  write_approval: true
+skills:
+  write_approval: true
+
+# Nothing installs itself, and a scheduled job never waits on an approval. Copy the security block in last,
+# and if you add Discord later, set it back to true until the bot has answered you, because Hermes downloads its
+# Discord library the first time it connects.
+security:
+  allow_lazy_installs: false
+approvals:
+  cron_mode: deny

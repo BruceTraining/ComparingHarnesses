@@ -1,0 +1,20 @@
+# The Home Database, registered as 3 servers in ~/.hermes/config.yaml, one (1) entry per server.
+# Each entry starts its server through uv, from the 4 files in ~/home-db (8_github/home-db in the repository).
+# The same entries are printed in section 11 of the Hermes guide (version 8). Here, each args list is wrapped
+# over two (2) lines and each env is written on a single line, to match slide 317; YAML reads both forms the same.
+mcp_servers:
+  home_db_mail:
+    command: /opt/homebrew/bin/uv
+    args: ["run", "--locked", "--project", "/Users/home/home-db",
+           "/Users/home/home-db/home_db_mail.py"]
+    env: { HOME_DB_PATH: /Users/home/home-db/home.db }
+  home_db_chat:
+    command: /opt/homebrew/bin/uv
+    args: ["run", "--locked", "--project", "/Users/home/home-db",
+           "/Users/home/home-db/home_db_chat.py"]
+    env: { HOME_DB_PATH: /Users/home/home-db/home.db }
+  home_db_readonly:
+    command: /opt/homebrew/bin/uv
+    args: ["run", "--locked", "--project", "/Users/home/home-db",
+           "/Users/home/home-db/home_db_readonly.py"]
+    env: { HOME_DB_PATH: /Users/home/home-db/home.db }

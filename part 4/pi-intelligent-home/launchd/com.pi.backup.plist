@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>EnvironmentVariables</key>
+	<dict>
+		<key>HOME</key>
+		<string>/Users/home</string>
+		<key>HOME_DB_PATH</key>
+		<string>/Users/home/home-db/home.db</string>
+		<key>HOME_DIR</key>
+		<string>/Users/home/pi-intelligent-home</string>
+		<key>HOME_MODEL</key>
+		<string>openrouter/qwen/qwen3.8-flash</string>
+		<key>PATH</key>
+		<string>/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin</string>
+		<key>PI_CODING_AGENT_DIR</key>
+		<string>/Users/home/.pi-home</string>
+	</dict>
+	<key>Label</key>
+	<string>com.pi.backup</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/bin/sh</string>
+		<string>/Users/home/pi-intelligent-home/jobs/backup.sh</string>
+	</array>
+	<key>StandardErrorPath</key>
+	<string>/Users/home/Library/Logs/pi/backup.log</string>
+	<key>StandardOutPath</key>
+	<string>/Users/home/Library/Logs/pi/backup.log</string>
+	<key>StartCalendarInterval</key>
+	<dict>
+		<key>Hour</key>
+		<integer>2</integer>
+		<key>Minute</key>
+		<integer>0</integer>
+	</dict>
+	<key>WorkingDirectory</key>
+	<string>/Users/home/pi-intelligent-home</string>
+</dict>
+</plist>

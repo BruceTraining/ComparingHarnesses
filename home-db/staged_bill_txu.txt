@@ -1,0 +1,14 @@
+TXU Energy
+Your bill for December 2026 is ready
+
+Account: 9000-1234-5678
+Service address: 1234 Example Lane, Dallas, TX 75214
+Service period: 2026-11-14 to 2026-12-13
+Electricity used: 1,650 kWh
+Energy charges: $260.70
+Base charge: $9.95
+Oncor delivery charges are included in the energy charges above.
+Total amount due: $270.65
+Payment due date: 2027-01-03
+
+Why is this bill higher? Your home used 1,650 kWh this period, compared with 1,129 kWh in the same period last year. Nine days of freezing weather in this period are the most likely cause.

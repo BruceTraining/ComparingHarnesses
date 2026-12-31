@@ -1,0 +1,13 @@
+{
+  "autoEnableCodemode": false,
+  "mcpServers": {
+    "home_db": {
+      "command": "/usr/bin/env",
+      "args": ["-i", "HOME_DB_PATH=/Users/home/home-db/home.db",
+               "/opt/homebrew/bin/uv", "run", "--locked", "--project", "/Users/home/home-db",
+               "/Users/home/home-db/home_db_mail.py"],
+      "exposure": "hidden",
+      "toolExposure": { "record_bill": "direct", "record_purchase": "direct" }
+    }
+  }
+}

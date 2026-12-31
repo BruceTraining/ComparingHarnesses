@@ -1,0 +1,16 @@
+node_modules/
+run/
+*.db
+*.db-wal
+*.db-shm
+.venv/
+__pycache__/
+.env
+# dsh keeps conversations, reports, and secrets under its homes. The profiles are tracked, and these are not.
+dsh/*/sessions/
+dsh/*/storages/
+dsh/*/logs/
+dsh/*/cache/
+dsh/*/.credentials.yaml
+dsh/*/.credentials.yaml.lock
+dsh/*/.env

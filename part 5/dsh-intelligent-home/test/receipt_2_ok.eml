@@ -1,0 +1,22 @@
+Delivered-To: yourhome@gmail.com
+Authentication-Results: mx.google.com;
+       dkim=pass header.i=@example.com header.s=google header.b=abc123;
+       spf=pass (google.com: domain of you@example.com designates 209.85.220.41 as permitted sender) smtp.mailfrom=you@example.com;
+       dmarc=pass (p=NONE sp=NONE dis=NONE) header.from=example.com
+From: You <you@example.com>
+To: yourhome@gmail.com
+Subject: Fwd: Your receipt from Example Market
+Content-Type: text/plain; charset="UTF-8"
+
+---------- Forwarded message ---------
+From: Example Market <receipts@examplemarket.example>
+Date: Sun, Sep 27, 2026
+Subject: Your receipt from Example Market
+
+EXAMPLE MARKET #114              09/27/2026
+ORGANIC WHOLE MILK HALF GAL            4.29
+BANANAS 2.1 LB @ 0.69                  1.45
+GROUND COFFEE 12 OZ                    9.99
+TOTAL                                 15.73
+
+Paid with the card that ends in 0000. Thank you!

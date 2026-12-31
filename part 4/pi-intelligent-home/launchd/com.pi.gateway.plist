@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>EnvironmentVariables</key>
+	<dict>
+		<key>DISCORD_OWNER_ID</key>
+		<string>&lt;your snowflake&gt;</string>
+		<key>DISCORD_SERVER_CMD</key>
+		<string>node --experimental-strip-types server.ts</string>
+		<key>DISCORD_SERVER_DIR</key>
+		<string>/Users/home/pi-intelligent-home/discord-server</string>
+		<key>DISCORD_STATE_DIR</key>
+		<string>/Users/home/pi-intelligent-home/discord-state</string>
+		<key>HOME</key>
+		<string>/Users/home</string>
+		<key>HOME_DIR</key>
+		<string>/Users/home/pi-intelligent-home</string>
+		<key>HOME_MODEL</key>
+		<string>openrouter/qwen/qwen3.8-flash</string>
+		<key>HOME_THINKER</key>
+		<string>moonshotai/kimi-k3</string>
+		<key>PATH</key>
+		<string>/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin</string>
+		<key>PI_CODING_AGENT_DIR</key>
+		<string>/Users/home/.pi-home</string>
+	</dict>
+	<key>KeepAlive</key>
+	<true/>
+	<key>Label</key>
+	<string>com.pi.gateway</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/bin/sh</string>
+		<string>/Users/home/pi-intelligent-home/jobs/gateway.sh</string>
+	</array>
+	<key>RunAtLoad</key>
+	<true/>
+	<key>StandardErrorPath</key>
+	<string>/Users/home/Library/Logs/pi/gateway.log</string>
+	<key>StandardOutPath</key>
+	<string>/Users/home/Library/Logs/pi/gateway.log</string>
+	<key>ThrottleInterval</key>
+	<integer>900</integer>
+	<key>WorkingDirectory</key>
+	<string>/Users/home/pi-intelligent-home</string>
+</dict>
+</plist>

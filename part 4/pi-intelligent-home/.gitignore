@@ -1,0 +1,6 @@
+node_modules/
+run/
+discord-state/.env
+discord-server/node_modules/
+*.db
+__pycache__/

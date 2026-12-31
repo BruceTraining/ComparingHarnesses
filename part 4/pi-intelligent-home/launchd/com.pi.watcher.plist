@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>EnvironmentVariables</key>
+	<dict>
+		<key>HOME</key>
+		<string>/Users/home</string>
+		<key>HOME_DIR</key>
+		<string>/Users/home/pi-intelligent-home</string>
+		<key>HOME_MAIL_ALLOW</key>
+		<string>you@example.com</string>
+		<key>HOME_MAIL_USER</key>
+		<string>yourhome@gmail.com</string>
+		<key>HOME_MODEL</key>
+		<string>openrouter/qwen/qwen3.8-flash</string>
+		<key>PATH</key>
+		<string>/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin</string>
+		<key>PI_CODING_AGENT_DIR</key>
+		<string>/Users/home/.pi-home</string>
+		<key>READER_AGENT_DIR</key>
+		<string>/Users/home/.pi-reader</string>
+	</dict>
+	<key>KeepAlive</key>
+	<true/>
+	<key>Label</key>
+	<string>com.pi.watcher</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/bin/sh</string>
+		<string>/Users/home/pi-intelligent-home/jobs/watcher.sh</string>
+	</array>
+	<key>RunAtLoad</key>
+	<true/>
+	<key>StandardErrorPath</key>
+	<string>/Users/home/Library/Logs/pi/watcher.log</string>
+	<key>StandardOutPath</key>
+	<string>/Users/home/Library/Logs/pi/watcher.log</string>
+	<key>ThrottleInterval</key>
+	<integer>900</integer>
+	<key>WorkingDirectory</key>
+	<string>/Users/home/pi-intelligent-home</string>
+</dict>
+</plist>

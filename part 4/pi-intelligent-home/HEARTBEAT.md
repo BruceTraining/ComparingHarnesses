@@ -1,0 +1,4 @@
+- Check electric and gas bills with bill_trend.
+- Alert the owner with discord_reply if any latest bill is over 20% above average and no ALERT note exists.
+- After an alert, save an ALERT note with add_note.
+- Otherwise reply HEARTBEAT_OK and nothing else.

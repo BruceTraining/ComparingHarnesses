@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Label</key>
+	<string>com.dsh.weekly</string>
+	<key>ProgramArguments</key>
+	<array>
+		<string>/bin/sh</string>
+		<string>/Users/home/dsh-intelligent-home/jobs/clock.sh</string>
+		<string>weekly</string>
+	</array>
+	<key>EnvironmentVariables</key>
+	<dict>
+		<key>HOME</key>
+		<string>/Users/home</string>
+		<key>HOME_DIR</key>
+		<string>/Users/home/dsh-intelligent-home</string>
+		<key>HOME_OWNER_ID</key>
+		<string>123456789012345678</string>
+		<key>PATH</key>
+		<string>/opt/homebrew/bin:/usr/bin:/bin</string>
+	</dict>
+	<key>WorkingDirectory</key>
+	<string>/Users/home/dsh-intelligent-home</string>
+	<key>StartCalendarInterval</key>
+	<dict>
+		<key>Weekday</key>
+		<integer>1</integer>
+		<key>Hour</key>
+		<integer>8</integer>
+		<key>Minute</key>
+		<integer>0</integer>
+	</dict>
+	<key>Umask</key>
+	<integer>63</integer>
+	<key>StandardOutPath</key>
+	<string>/Users/home/Library/Logs/dsh/weekly.log</string>
+	<key>StandardErrorPath</key>
+	<string>/Users/home/Library/Logs/dsh/weekly.log</string>
+</dict>
+</plist>
